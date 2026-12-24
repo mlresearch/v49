@@ -26,6 +26,7 @@ lastpage: 622
 page: 605-622
 order: 605
 cycles: false
+bibtex_author: Cesa-Bianchi, Nicol`o and Gentile, Claudio and Mansour, Yishay and Minora, Alberto
 author:
 - given: Nicol‘o
   family: Cesa-Bianchi

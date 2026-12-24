@@ -25,6 +25,7 @@ lastpage: 1375
 page: 1357-1375
 order: 1357
 cycles: false
+bibtex_author: Papadimitriou, Christos and Petti, Samantha and Vempala, Santosh
 author:
 - given: Christos
   family: Papadimitriou

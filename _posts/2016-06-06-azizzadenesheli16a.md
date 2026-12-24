@@ -23,6 +23,7 @@ lastpage: 256
 page: 193-256
 order: 193
 cycles: false
+bibtex_author: Azizzadenesheli, Kamyar and Lazaric, Alessandro and Anandkumar, Animashree
 author:
 - given: Kamyar
   family: Azizzadenesheli

@@ -22,6 +22,7 @@ lastpage: 1318
 page: 1298-1318
 order: 1298
 cycles: false
+bibtex_author: Morgenstern, Jamie and Roughgarden, Tim
 author:
 - given: Jamie
   family: Morgenstern

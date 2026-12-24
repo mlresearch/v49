@@ -40,6 +40,7 @@ lastpage: 849
 page: 831-849
 order: 831
 cycles: false
+bibtex_author: Diakonikolas, I. and Kane, D. M. and Stewart, A.
 author:
 - given: I.
   family: Diakonikolas

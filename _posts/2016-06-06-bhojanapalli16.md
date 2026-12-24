@@ -26,6 +26,7 @@ lastpage: 582
 page: 530-582
 order: 530
 cycles: false
+bibtex_author: Bhojanapalli, Srinadh and Kyrillidis, Anastasios and Sanghavi, Sujay
 author:
 - given: Srinadh
   family: Bhojanapalli

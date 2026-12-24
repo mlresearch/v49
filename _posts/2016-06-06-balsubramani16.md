@@ -24,6 +24,7 @@ lastpage: 360
 page: 336-360
 order: 336
 cycles: false
+bibtex_author: Balsubramani, Akshay and Karnin, Zohar and Schapire, Robert E. and Zoghi, Masrour
 author:
 - given: Akshay
   family: Balsubramani
