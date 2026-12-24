@@ -24,6 +24,7 @@ abstract: 'We give an algorithm for properly learning Poisson binomial distribut
   fitting problem to a collection of (1/ε)^O(\log \log(1/ε)) systems of low-degree
   polynomial inequalities. We show that each such system can be solved in time (1/ε)^O(\log
   \log(1/ε)), which yields the overall running time of our algorithm. '
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: diakonikolas16b

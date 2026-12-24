@@ -15,6 +15,7 @@ abstract: 'We study networks of communicating learning agents that cooperate to 
   agents to choose their parameters according to their centrality in G, strictly improves
   the regret. Finally, as a by-product of our analysis, we provide the first characterization
   of the minimax regret for bandit learning with delay. '
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: cesa-bianchi16

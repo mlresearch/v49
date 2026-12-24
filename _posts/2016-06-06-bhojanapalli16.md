@@ -15,6 +15,7 @@ abstract: 'We study the minimization of a convex function f(X) over the set of n
   widely used in practice for problems that can be posed as matrix factorization.
   To the best of our knowledge, this is the first paper to provide precise convergence
   rate guarantees for general convex functions under standard convex assumptions.'
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: bhojanapalli16

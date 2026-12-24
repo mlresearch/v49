@@ -14,6 +14,7 @@ abstract: We study Boolean functions of an arbitrary number of input variables t
   where the size of the construction grows as the inverse square of the interval width.
   This phenomenon, that errors are higher closer to thresholds (and thresholds closer
   to the boundary are harder to represent), is a well-known cognitive finding.
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: papadimitriou16

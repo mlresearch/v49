@@ -28,6 +28,7 @@ abstract: 'We study the structure and learnability of sums of independent intege
   learning algorithm for Poisson multinomial distributions. In a separate work, we
   build on our Fourier-based approach to obtain the fastest known proper learning
   algorithm for Poisson binomial distributions (2-SIIRVs). '
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: diakonikolas16a

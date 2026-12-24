@@ -11,6 +11,7 @@ abstract: 'We present a general framework for proving polynomial sample complexi
   effectively imply that whenever it is possible to compute a near-optimal simple
   auction with a known prior, it is also possible to compute such an auction with
   an unknown prior, given a polynomial number of samples. '
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: morgenstern16

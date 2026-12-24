@@ -14,6 +14,7 @@ abstract: 'We consider the problem of learning distributions in the presence of 
   this task. Both the analysis of the algorithm and the lower bound showing its optimality
   are obtained by establishing connections between the problem of testing junta distributions
   and testing uniformity of weighted collections of distributions. '
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: aliakbarpour16

@@ -12,6 +12,7 @@ abstract: We propose a new reinforcement learning algorithm for partially observ
   on the estimated POMDP model. We prove an order-optimal regret bound w.r.t. the
   optimal memoryless policy and efficient scaling with respect to the dimensionality
   of observation and action spaces.
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: azizzadenesheli16a

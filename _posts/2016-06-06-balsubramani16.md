@@ -13,6 +13,7 @@ abstract: We study the multi-armed dueling bandit problem in which feedback is p
   to a unique von Neumann winner with sparsity s, is at most O(\sqrtsT), plus an instance-dependent
   constant. Thus, when the sparsity is much smaller than the total number of actions,
   our result indicates that learning can be substantially faster.
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: balsubramani16
